@@ -1,0 +1,15 @@
+{
+  "arquivo": "Nessa cidade, quando alguém sente saudade de você, você sai voando até ela 🥲.mp4",
+  "largura": 1080,
+  "altura": 1920,
+  "fps": 30,
+  "duracao_s": 127.55,
+  "limiar_corte": 0.3,
+  "cortes": 58,
+  "planos": 59,
+  "plano_mediana_s": 1.73,
+  "plano_media_s": 2.16,
+  "brilho_medio": 139,
+  "saturacao_media": 23.2,
+  "quadros_quase_parados_pct": 45.2
+}

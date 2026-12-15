@@ -1,0 +1,6 @@
+# arquivos temporários do render
+_render.mp4
+_base.mp4
+node_modules/
+.DS_Store
+Thumbs.db

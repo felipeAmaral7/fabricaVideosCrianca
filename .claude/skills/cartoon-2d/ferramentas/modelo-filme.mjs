@@ -22,4 +22,7 @@ const cenas = [
   },
 ];
 
+// Capa (opcional): quem aparece na thumb. Sem isto, vai o personagem que fica mais tempo em cena.
+// export const capa = { ap: protagonista, expressao: 'surpreso', bracoE: 'abertos', bracoD: 'abertos' };
+
 export default { fps: 30, duracao: TOTAL, cenas, legendas: legendasDoProjeto(P) };
